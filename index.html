@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio trial 3</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #111;
+      color: #fff;
+      width: 100%;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #080614;
+      padding: 30px 30px;
+    }
+
+    .logo {
+      font-size: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 35px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+    }
+
+    .nav-links a:hover{
+        color: rebeccapurple;
+    }
+
+    .menu-icon {
+      display: none;
+      font-size: 22px;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      min-height: 90vh;
+    }
+
+    .image-section {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .image-section img {
+      width: fit-content;
+      height: 90vh;
+      object-fit: cover;
+    }
+
+    .text-section {
+      flex: 1;
+      background-color: #111;
+      padding: 60px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .text-section h1 {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+
+    .text-section h1 span {
+      font-weight: 400;
+    }
+
+    .text-section p {
+      max-width: 500px;
+      margin-bottom: 30px;
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      background: #fff;
+      color: #111;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .video-btn {
+      background: none;
+      border: 1px solid #fff;
+      color: #fff;
+    }
+
+    .video-btn:hover{
+        background-color: red;
+    }
+
+    footer {
+      padding: 20px 40px;
+      text-align: right;
+      font-size: 13px;
+      background: #080614;
+    }
+
+    .logo:hover{
+        color: rebeccapurple;
+        cursor: pointer;
+        
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        background: #222;
+        position: absolute;
+        top: 60px;
+        right: 30px;
+        padding: 20px;
+      }
+
+      .nav-links.show {
+        display: flex;
+      }
+
+      .menu-icon {
+        display: block;
+      }
+
+      .container {
+        flex-direction: column;
+      }
+
+      .text-section {
+        padding: 40px 20px;
+        text-align: center;
+      }
+      
+      .text-section h1 {
+        font-size: 2.5rem;
+      }
+
+      .buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .image-section img{
+        margin: auto;
+        width: 100%;
+        height: 80vh;
+        padding: 10px 10px;
+        object-fit: cover;
+      }
+
+      .text-section p{
+        text-align: justify;
+        margin: auto;
+        margin-bottom: 10px;
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Chibuzo Ogbodo Portfolio</div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#">Home</a>
+      <a href="#">Photo</a>
+      <a href="#">About Me</a>
+      <a href="#">Contact</a>
+    </nav>
+    <div class="menu-icon" onclick="toggleMenu()">+</div>
+    <!-- ☰ -->
+  </header>
+
+  <main class="container">
+    <div class="image-section">
+      <img src="chibuzo 2.jpg" alt="Portrait" />
+    </div>
+    <div class="text-section">
+      <h1><span>My</span><br />Portfolio</h1>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+        tempor incididunt ut labore et dolore magna aliqua.
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Excepturi rem cum, blanditiis 
+        eum dolores maiores. Quam accusantium 
+        soluta libero ipsam! Reiciendis quia iusto temporibus rerum id repellat minima recusandae vel.
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+        Architecto nobis corrupti eius repudiandae totam dolorem similique distinctio ut odio quod, 
+        cum maiores asperiores corporis, culpa doloremque! Esse earum obcaecati tenetur?
+      </p>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+        Saepe officiis error dicta eum dignissimos expedita voluptate modi, 
+        aliquid assumenda sunt aliquam ullam dolorem consequatur,
+        doloremque laboriosam blanditiis voluptatem itaque! Similique.
+      </p>
+      <div class="buttons">
+        <button>Explore Now</button>
+        <button class="video-btn">▶ Play Video</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Page | 01
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navLinks');
+      nav.classList.toggle('show');
+    }
+  </script>
+
+</body>
+</html>
